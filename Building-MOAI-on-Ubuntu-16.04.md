@@ -93,6 +93,10 @@ cd android-sdk/tools/bin
 ./sdkmanager "platforms;android-22"
 ./sdkmanager "extras;android;m2repository"
 ./sdkmanager "extras;google;m2repository"
+
+#some 32bit libraries needed for the android host atm (since it uses build tools 22.0.1)
+apt-get install lib32stdc++6 lib32z1
+
 ```
 
 now to tell our environment where these things are edit the moai-community/scripts/env-local.sh to set the path to ANDROID_NDK
