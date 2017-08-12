@@ -72,7 +72,11 @@ grab the SDK
 
 ```sh
 wget https://dl.google.com/android/repository/sdk-tools-linux-3859397.zip
-unzip sdk-tools-linux-3859397.zip
+unzip -d android-sdk sdk-tools-linux-3859397.zip
+
+cd android-sdk/tools/bin
+./sdkmanager platform-tools
+./sdkmanager "build-tools;26.0.1"
 ```
 
 grab jdk
