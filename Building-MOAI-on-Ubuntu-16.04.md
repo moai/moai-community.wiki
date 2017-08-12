@@ -62,11 +62,16 @@ pito
 Grab the NDK
 
 ```sh
-
 wget https://dl.google.com/android/repository/android-ndk-r12b-linux-x86_64.zip
 unzip android-ndk-r12b-linux-x86_64.zip
-
 ```
+
+grab jdk
+
+```sh
+apt-get install default-jdk
+```
+
 
 grab the SDK
 
@@ -82,8 +87,3 @@ cd android-sdk/tools/bin
 ./sdkmanager "extras;google;m2repository"
 ```
 
-grab jdk
-
-```sh
-apt-get install default-jdk
-```
