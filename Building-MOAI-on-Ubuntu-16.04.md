@@ -94,7 +94,7 @@ cd android-sdk/tools/bin
 ./sdkmanager "extras;android;m2repository"
 ./sdkmanager "extras;google;m2repository"
 
-#some 32bit libraries needed for the android host atm (since it uses build tools 22.0.1)
+#some 32bit libraries are needed for the android sdk tools to run correctly atm (since it uses build tools 22.0.1)
 apt-get install lib32stdc++6 lib32z1
 
 ```
