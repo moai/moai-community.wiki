@@ -14,9 +14,31 @@ Grab moai community and checkout the pull-180 branch
 ```sh
 git clone https://github.com/moai/moai-community.git --recursive
 cd moai-community
+```
+Submodules are a pain, lets get on the right branch and ensure the submodules are happy
+
+```sh
 git checkout pull-180
 git submodule update
+cd sdk/moai
+git submodule init
+git submodule update --recursive
+cd ../..
 ```
+setup our local environment (and helper script)
+
+```sh
+cp scripts/env-local.sh.template scripts/env-local.sh
+source ./scripts/env-linux.sh
+```
+
+build libmoai
+
+```sh
+./scripts/build-linux.sh
+```
+
+
 
 
 
