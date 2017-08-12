@@ -77,6 +77,7 @@ unzip -d android-sdk sdk-tools-linux-3859397.zip
 cd android-sdk/tools/bin
 ./sdkmanager platform-tools
 ./sdkmanager "build-tools;26.0.1"
+./sdkmanager "platforms;android-22"
 ```
 
 grab jdk
