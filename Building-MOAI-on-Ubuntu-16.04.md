@@ -120,6 +120,8 @@ build an android host
 cd ~/moaiproj
 pito host create android
 pito host build android
+#apk is spat out here. you can build and debug with android studio, or use adb to install and launch apk
+ls /hosts/android/moai/build/outputs/apk
 ```
 
 
