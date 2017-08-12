@@ -1,5 +1,7 @@
 Tested on fresh ubuntu 16.04 installation (as root)
 
+## Building linux Host (needed for pito)
+
 Install Prerequisites
 
 ```sh
@@ -46,18 +48,25 @@ export PATH=$PATH:$(pwd)
 cd ..
 ```
 
+## Testing linux Host (needed for pito)
+
 Test pito 
 
 ```
 pito
 ```
+If that worked, lets make a project
 
+```
+cd ~
+pito new-project moaiproj
+cd moaiproj
+pito run
+```
+you should see a moai window with an example app.
+Lets get ready to add an android host
 
-
-
-
-
-
+### Building Android Libs/Host
 
 Grab the NDK
 
@@ -71,7 +80,6 @@ grab jdk
 ```sh
 apt-get install default-jdk
 ```
-
 
 grab the SDK
 
@@ -96,10 +104,16 @@ source ./scripts/env-linux.sh
 
 Build android native shared libraries
 
-```
+```sh
 ./scripts/build-android.sh
 ```
 
+build an android host
+
+```sh
+cd ~/moaiproj
+pito host create android
+```
 
 
 
