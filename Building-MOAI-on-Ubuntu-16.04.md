@@ -127,7 +127,7 @@ ls /hosts/android/moai/build/outputs/apk
 To quickly launch the latest version of your application on android without waiting for a full rebuild of the apk, you cna use `pito run -a` which will use your last built apk from `pito host build android` and repack it with latest assets and lua files, it will then launch on the first detected device.
 
 ```
-pito run -a #this 
+pito run -a 
 ```
 
 
