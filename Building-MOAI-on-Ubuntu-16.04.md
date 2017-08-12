@@ -74,3 +74,9 @@ grab the SDK
 wget https://dl.google.com/android/repository/sdk-tools-linux-3859397.zip
 unzip sdk-tools-linux-3859397.zip
 ```
+
+grab jdk
+
+```sh
+apt-get install default-jdk
+```
