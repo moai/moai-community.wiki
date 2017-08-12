@@ -68,3 +68,9 @@ unzip android-ndk-r12b-linux-x86_64.zip
 
 ```
 
+grab the SDK
+
+```sh
+wget https://dl.google.com/android/repository/sdk-tools-linux-3859397.zip
+unzip sdk-tools-linux-3859397.zip
+```
