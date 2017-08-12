@@ -96,9 +96,11 @@ cd android-sdk/tools/bin
 ```
 
 now to tell our environment where these things are edit the moai-community/scripts/env-local.sh to set the path to ANDROID_NDK
-
+and ANDROID_SDK_HOME
 ```sh
-vi ./scripts/env-local.sh
+vi ./scripts/env-local.sh  
+# add keys for ANDROID_NDK=/home/<user>/android-ndk-r12b 
+# and ANDROID_SDK_HOME=/home/<user>/android-sdk
 source ./scripts/env-linux.sh
 ```
 
