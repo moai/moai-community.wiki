@@ -92,7 +92,12 @@ now to tell our environment where these things are edit the moai-community/scrip
 ```sh
 vi ./scripts/env-local.sh
 source ./scripts/env-linux.sh
+```
 
+Build android native shared libraries
+
+```
+./scripts/build-android.sh
 ```
 
 
