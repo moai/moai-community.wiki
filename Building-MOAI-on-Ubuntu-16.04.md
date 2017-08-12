@@ -32,12 +32,25 @@ cp scripts/env-local.sh.template scripts/env-local.sh
 source ./scripts/env-linux.sh
 ```
 
-build libmoai
+build moai binary for linux
 
 ```sh
 ./scripts/build-linux.sh
 ```
 
+add pito and moai to path
+
+```sh
+cd bin
+export PATH=$PATH:$(pwd)
+cd ..
+```
+
+Test pito 
+
+```
+pito
+```
 
 
 
