@@ -78,6 +78,8 @@ cd android-sdk/tools/bin
 ./sdkmanager platform-tools
 ./sdkmanager "build-tools;26.0.1"
 ./sdkmanager "platforms;android-22"
+./sdkmanager "extras;android;m2repository"
+./sdkmanager "extras;google;m2repository"
 ```
 
 grab jdk
