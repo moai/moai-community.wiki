@@ -87,3 +87,17 @@ cd android-sdk/tools/bin
 ./sdkmanager "extras;google;m2repository"
 ```
 
+now to tell our environment where these things are edit the moai-community/scripts/env-local.sh to set the path to ANDROID_NDK
+
+```sh
+vi ./scripts/env-local.sh
+source ./scripts/env-linux.sh
+
+```
+
+
+
+
+
+
+
