@@ -130,6 +130,7 @@ To quickly launch the latest version of your application on android without wait
 pito run -a 
 ```
 
+Note: if you haven't built with android studio, the pito run -a will fail to find your debug store, just copy the keystore from your `android-sdk/.android/debug.keystore` to `~/.android/debug.keystore` and it will behave itself.
 
 
 
