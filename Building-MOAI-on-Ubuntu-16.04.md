@@ -66,7 +66,7 @@ pito run
 you should see a moai window with an example app.
 Lets get ready to add an android host
 
-### Building Android Libs/Host
+## Building Android Libs/Host
 
 Grab the NDK
 
@@ -113,6 +113,7 @@ build an android host
 ```sh
 cd ~/moaiproj
 pito host create android
+pito host build android
 ```
 
 
